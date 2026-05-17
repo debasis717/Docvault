@@ -1,0 +1,8 @@
+# Ignore sensitive files
+config/database.php
+uploads/*
+*.log
+
+# Ignore XAMPP specific files
+.DS_Store
+Thumbs.db
